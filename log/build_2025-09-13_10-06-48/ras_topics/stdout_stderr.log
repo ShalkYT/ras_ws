@@ -1,0 +1,31 @@
+running egg_info
+writing ../../build/ras_topics/ras_topics.egg-info/PKG-INFO
+writing dependency_links to ../../build/ras_topics/ras_topics.egg-info/dependency_links.txt
+writing entry points to ../../build/ras_topics/ras_topics.egg-info/entry_points.txt
+writing requirements to ../../build/ras_topics/ras_topics.egg-info/requires.txt
+writing top-level names to ../../build/ras_topics/ras_topics.egg-info/top_level.txt
+reading manifest file '../../build/ras_topics/ras_topics.egg-info/SOURCES.txt'
+writing manifest file '../../build/ras_topics/ras_topics.egg-info/SOURCES.txt'
+running build
+running build_py
+copying ras_topics/number_suscriber.py -> /home/ras220/Documentos/ras_ws/build/ras_topics/build/lib/ras_topics
+copying ras_topics/publisher.py -> /home/ras220/Documentos/ras_ws/build/ras_topics/build/lib/ras_topics
+copying ras_topics/number_publisher.py -> /home/ras220/Documentos/ras_ws/build/ras_topics/build/lib/ras_topics
+running install
+running install_lib
+copying /home/ras220/Documentos/ras_ws/build/ras_topics/build/lib/ras_topics/number_suscriber.py -> /home/ras220/Documentos/ras_ws/install/ras_topics/lib/python3.12/site-packages/ras_topics
+copying /home/ras220/Documentos/ras_ws/build/ras_topics/build/lib/ras_topics/publisher.py -> /home/ras220/Documentos/ras_ws/install/ras_topics/lib/python3.12/site-packages/ras_topics
+copying /home/ras220/Documentos/ras_ws/build/ras_topics/build/lib/ras_topics/number_publisher.py -> /home/ras220/Documentos/ras_ws/install/ras_topics/lib/python3.12/site-packages/ras_topics
+byte-compiling /home/ras220/Documentos/ras_ws/install/ras_topics/lib/python3.12/site-packages/ras_topics/number_suscriber.py to number_suscriber.cpython-312.pyc
+byte-compiling /home/ras220/Documentos/ras_ws/install/ras_topics/lib/python3.12/site-packages/ras_topics/publisher.py to publisher.cpython-312.pyc
+byte-compiling /home/ras220/Documentos/ras_ws/install/ras_topics/lib/python3.12/site-packages/ras_topics/number_publisher.py to number_publisher.cpython-312.pyc
+running install_data
+running install_egg_info
+removing '/home/ras220/Documentos/ras_ws/install/ras_topics/lib/python3.12/site-packages/ras_topics-0.0.0-py3.12.egg-info' (and everything under it)
+Copying ../../build/ras_topics/ras_topics.egg-info to /home/ras220/Documentos/ras_ws/install/ras_topics/lib/python3.12/site-packages/ras_topics-0.0.0-py3.12.egg-info
+running install_scripts
+Installing publisher_int script to /home/ras220/Documentos/ras_ws/install/ras_topics/lib/ras_topics
+Installing publisher_string script to /home/ras220/Documentos/ras_ws/install/ras_topics/lib/ras_topics
+Installing suscriber_int script to /home/ras220/Documentos/ras_ws/install/ras_topics/lib/ras_topics
+Installing suscriber_string script to /home/ras220/Documentos/ras_ws/install/ras_topics/lib/ras_topics
+writing list of installed files to '/home/ras220/Documentos/ras_ws/build/ras_topics/install.log'

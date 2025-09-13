@@ -1,0 +1,41 @@
+[1.418s] Invoking command in '/home/ras220/Documentos/ras_ws/src/ras_topics': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ras220/Documentos/ras_ws/build/ras_topics/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ras220/Documentos/ras_ws/install/ras_topics/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ras_topics build --build-base /home/ras220/Documentos/ras_ws/build/ras_topics/build install --record /home/ras220/Documentos/ras_ws/build/ras_topics/install.log --single-version-externally-managed install_data
+[1.780s] running egg_info
+[1.781s] creating ../../build/ras_topics/ras_topics.egg-info
+[1.810s] writing ../../build/ras_topics/ras_topics.egg-info/PKG-INFO
+[1.811s] writing dependency_links to ../../build/ras_topics/ras_topics.egg-info/dependency_links.txt
+[1.811s] writing entry points to ../../build/ras_topics/ras_topics.egg-info/entry_points.txt
+[1.811s] writing requirements to ../../build/ras_topics/ras_topics.egg-info/requires.txt
+[1.811s] writing top-level names to ../../build/ras_topics/ras_topics.egg-info/top_level.txt
+[1.812s] writing manifest file '../../build/ras_topics/ras_topics.egg-info/SOURCES.txt'
+[1.873s] reading manifest file '../../build/ras_topics/ras_topics.egg-info/SOURCES.txt'
+[1.874s] writing manifest file '../../build/ras_topics/ras_topics.egg-info/SOURCES.txt'
+[1.874s] running build
+[1.874s] running build_py
+[1.874s] creating /home/ras220/Documentos/ras_ws/build/ras_topics/build
+[1.874s] creating /home/ras220/Documentos/ras_ws/build/ras_topics/build/lib
+[1.875s] creating /home/ras220/Documentos/ras_ws/build/ras_topics/build/lib/ras_topics
+[1.875s] copying ras_topics/publisher.py -> /home/ras220/Documentos/ras_ws/build/ras_topics/build/lib/ras_topics
+[1.875s] copying ras_topics/__init__.py -> /home/ras220/Documentos/ras_ws/build/ras_topics/build/lib/ras_topics
+[1.875s] copying ras_topics/suscriber.py -> /home/ras220/Documentos/ras_ws/build/ras_topics/build/lib/ras_topics
+[1.875s] running install
+[1.884s] running install_lib
+[1.924s] creating /home/ras220/Documentos/ras_ws/install/ras_topics/lib/python3.12/site-packages/ras_topics
+[1.925s] copying /home/ras220/Documentos/ras_ws/build/ras_topics/build/lib/ras_topics/publisher.py -> /home/ras220/Documentos/ras_ws/install/ras_topics/lib/python3.12/site-packages/ras_topics
+[1.925s] copying /home/ras220/Documentos/ras_ws/build/ras_topics/build/lib/ras_topics/__init__.py -> /home/ras220/Documentos/ras_ws/install/ras_topics/lib/python3.12/site-packages/ras_topics
+[1.925s] copying /home/ras220/Documentos/ras_ws/build/ras_topics/build/lib/ras_topics/suscriber.py -> /home/ras220/Documentos/ras_ws/install/ras_topics/lib/python3.12/site-packages/ras_topics
+[1.926s] byte-compiling /home/ras220/Documentos/ras_ws/install/ras_topics/lib/python3.12/site-packages/ras_topics/publisher.py to publisher.cpython-312.pyc
+[1.927s] byte-compiling /home/ras220/Documentos/ras_ws/install/ras_topics/lib/python3.12/site-packages/ras_topics/__init__.py to __init__.cpython-312.pyc
+[1.927s] byte-compiling /home/ras220/Documentos/ras_ws/install/ras_topics/lib/python3.12/site-packages/ras_topics/suscriber.py to suscriber.cpython-312.pyc
+[1.927s] running install_data
+[1.928s] creating /home/ras220/Documentos/ras_ws/install/ras_topics/share/ament_index
+[1.928s] creating /home/ras220/Documentos/ras_ws/install/ras_topics/share/ament_index/resource_index
+[1.928s] creating /home/ras220/Documentos/ras_ws/install/ras_topics/share/ament_index/resource_index/packages
+[1.928s] copying resource/ras_topics -> /home/ras220/Documentos/ras_ws/install/ras_topics/share/ament_index/resource_index/packages
+[1.928s] copying package.xml -> /home/ras220/Documentos/ras_ws/install/ras_topics/share/ras_topics
+[1.928s] running install_egg_info
+[1.965s] Copying ../../build/ras_topics/ras_topics.egg-info to /home/ras220/Documentos/ras_ws/install/ras_topics/lib/python3.12/site-packages/ras_topics-0.0.0-py3.12.egg-info
+[1.967s] running install_scripts
+[2.159s] Installing publisher_string script to /home/ras220/Documentos/ras_ws/install/ras_topics/lib/ras_topics
+[2.159s] Installing suscriber_string script to /home/ras220/Documentos/ras_ws/install/ras_topics/lib/ras_topics
+[2.160s] writing list of installed files to '/home/ras220/Documentos/ras_ws/build/ras_topics/install.log'
+[2.195s] Invoked command in '/home/ras220/Documentos/ras_ws/src/ras_topics' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ras220/Documentos/ras_ws/build/ras_topics/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ras220/Documentos/ras_ws/install/ras_topics/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ras_topics build --build-base /home/ras220/Documentos/ras_ws/build/ras_topics/build install --record /home/ras220/Documentos/ras_ws/build/ras_topics/install.log --single-version-externally-managed install_data

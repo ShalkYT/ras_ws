@@ -1,0 +1,6 @@
+[console_scripts]
+publisher_int = ras_topics.number_publisher:main
+publisher_string = ras_topics.publisher:main
+suscriber_int = ras_topics.number_suscriber:main
+suscriber_string = ras_topics.suscriber:main
+suscriber_uppercase = ras_topics.uppercase_suscriber:main
